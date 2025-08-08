@@ -1,0 +1,14 @@
+﻿global using System.ComponentModel.DataAnnotations.Schema;
+global using Domain.Entities.DepartmentManagement;
+global using Domain.Entities.EmployeeManagement;
+global using System.Security.Claims;
+global using System.Linq.Expressions;
+global using Domain.Entities.LogHistoryManagement;
+global using System.Net;
+global using Domain.Dtos;
+global using Domain.SD.Enums;
+global using System.Diagnostics.CodeAnalysis;
+global using Domain.Entities.EmployeeManagement.Dtos;
+global using Domain.Entities.LogHistoryManagement.Dtos;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Query;

@@ -1,0 +1,15 @@
+﻿global using Domain.SD.Enums;
+global using Application.Services.EmployeeManagement.Dtos;
+global using Domain.Dtos;
+global using Domain.Entities.EmployeeManagement.Dtos;
+global using AutoMapper;
+global using Domain.Entities.EmployeeManagement;
+global using Domain;
+global using Domain.Entities.LogHistoryManagement;
+global using Domain.Exceptions;
+global using Application.Services.DepartmentManagement.Dtos;
+global using Domain.Entities.DepartmentManagement.Dtos;
+global using Domain.Entities.DepartmentManagement;
+global using Domain.Entities.LogHistoryManagement.Dtos;
+global using System.ComponentModel.DataAnnotations;
+global using Application.CustomAttributes;

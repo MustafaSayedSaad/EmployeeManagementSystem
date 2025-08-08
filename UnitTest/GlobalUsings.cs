@@ -1,0 +1,11 @@
+﻿global using System.ComponentModel.DataAnnotations.Schema;
+global using Domain.Entities.DepartmentManagement;
+global using Domain.Entities.EmployeeManagement;
+global using Application.ApplicationServices;
+global using AutoMapper;
+global using Domain.Exceptions;
+global using NSubstitute;
+global using NSubstitute.ClearExtensions;
+global using System.ComponentModel.DataAnnotations;
+global using System.Reflection;
+global using Xunit;

@@ -1,0 +1,16 @@
+﻿global using Domain.Entities.DepartmentManagement;
+global using Domain.Entities.EmployeeManagement;
+global using Domain.Entities;
+global using Domain.Entities.LogHistoryManagement;
+global using Domain.ExtensionMethods;
+global using Microsoft.EntityFrameworkCore;
+global using System.Linq.Expressions;
+global using Domain;
+global using Infrastructure.Repositories.DepartmentManagement;
+global using Infrastructure.Repositories.EmployeeManagement;
+global using Infrastructure.Repositories.LogHistoryManagement;
+global using Domain.Dtos;
+global using Domain.Entities.EmployeeManagement.Dtos;
+global using System.Data;
+global using Microsoft.EntityFrameworkCore.Storage;
+global using Domain.Entities.LogHistoryManagement.Dtos;
